@@ -9,7 +9,8 @@
 `define CMOS_1      //cmos1作为视频输入；
 //`define CMOS_2      //cmos2作为视频输入；
 
-//这是一行修改
+//假设我在这里进行了新代码的添加vxv女女
+
 
 module hdmi_ddr_ov5640_top#(
 	parameter MEM_ROW_ADDR_WIDTH   = 15         ,

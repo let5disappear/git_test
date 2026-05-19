@@ -1,0 +1,160 @@
+Design Summary : All Constraints Met.
+
+Setup Summary(Slow Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ sys_clk                sys_clk                     14.358       0.000              0            273
+ ddrphy_clkin           ddrphy_clkin                 0.554       0.000              0          16295
+ ioclk0                 ioclk0                       1.692       0.000              0             24
+ ioclk1                 ioclk1                       1.692       0.000              0             72
+ cmos1_pclk             cmos1_pclk                   9.497       0.000              0             64
+ cmos1_pclk_16bit       cmos1_pclk_16bit            20.723       0.000              0            321
+ pix_clk                pix_clk                      0.760       0.000              0          16715
+ cfg_clk                cfg_clk                     94.918       0.000              0            861
+ hdmi_ddr_ov5640_top|rgmii_rxc
+                        hdmi_ddr_ov5640_top|rgmii_rxc
+                                                   996.229       0.000              0             54
+ pll_phase|eth_pll_phase/u_pll_e3/CLKOUT0
+                        pll_phase|eth_pll_phase/u_pll_e3/CLKOUT0
+                                                   985.652       0.000              0          10760
+ sys_clk|u_pll/u_pll_e3/CLKOUT2_Inferred
+                        sys_clk|u_pll/u_pll_e3/CLKOUT2_Inferred
+                                                    37.406       0.000              0             31
+====================================================================================================
+
+Hold Summary(Slow Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ sys_clk                sys_clk                      0.339       0.000              0            273
+ ddrphy_clkin           ddrphy_clkin                 0.190       0.000              0          16295
+ ioclk0                 ioclk0                       0.450       0.000              0             24
+ ioclk1                 ioclk1                       0.450       0.000              0             72
+ cmos1_pclk             cmos1_pclk                   0.171       0.000              0             64
+ cmos1_pclk_16bit       cmos1_pclk_16bit             0.200       0.000              0            321
+ pix_clk                pix_clk                      0.312       0.000              0          16715
+ cfg_clk                cfg_clk                      0.314       0.000              0            861
+ hdmi_ddr_ov5640_top|rgmii_rxc
+                        hdmi_ddr_ov5640_top|rgmii_rxc
+                                                     0.427       0.000              0             54
+ pll_phase|eth_pll_phase/u_pll_e3/CLKOUT0
+                        pll_phase|eth_pll_phase/u_pll_e3/CLKOUT0
+                                                     0.170       0.000              0          10760
+ sys_clk|u_pll/u_pll_e3/CLKOUT2_Inferred
+                        sys_clk|u_pll/u_pll_e3/CLKOUT2_Inferred
+                                                     0.427       0.000              0             31
+====================================================================================================
+
+Recovery Summary(Slow Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ sys_clk                sys_clk                     17.089       0.000              0             64
+ ddrphy_clkin           ddrphy_clkin                 4.950       0.000              0           2398
+ cmos1_pclk_16bit       cmos1_pclk_16bit            21.104       0.000              0              8
+ pix_clk                pix_clk                     10.412       0.000              0             62
+ cfg_clk                cfg_clk                     95.026       0.000              0             32
+====================================================================================================
+
+Removal Summary(Slow Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ sys_clk                sys_clk                      0.596       0.000              0             64
+ ddrphy_clkin           ddrphy_clkin                 0.416       0.000              0           2398
+ cmos1_pclk_16bit       cmos1_pclk_16bit             0.446       0.000              0              8
+ pix_clk                pix_clk                      0.986       0.000              0             62
+ cfg_clk                cfg_clk                      1.666       0.000              0             32
+====================================================================================================
+
+Minimum Pulse Width Summary(Slow Corner):
+****************************************************************************************************
+                                                                         WPWS Failing     WPWS Total
+ Clock                                            WPWS(ns)    TPWS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+Setup Summary(Fast Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ sys_clk                sys_clk                     15.916       0.000              0            273
+ ddrphy_clkin           ddrphy_clkin                 3.129       0.000              0          16295
+ ioclk0                 ioclk0                       1.834       0.000              0             24
+ ioclk1                 ioclk1                       1.834       0.000              0             72
+ cmos1_pclk             cmos1_pclk                  10.115       0.000              0             64
+ cmos1_pclk_16bit       cmos1_pclk_16bit            21.530       0.000              0            321
+ pix_clk                pix_clk                      4.762       0.000              0          16715
+ cfg_clk                cfg_clk                     96.333       0.000              0            861
+ hdmi_ddr_ov5640_top|rgmii_rxc
+                        hdmi_ddr_ov5640_top|rgmii_rxc
+                                                   997.289       0.000              0             54
+ pll_phase|eth_pll_phase/u_pll_e3/CLKOUT0
+                        pll_phase|eth_pll_phase/u_pll_e3/CLKOUT0
+                                                   989.460       0.000              0          10760
+ sys_clk|u_pll/u_pll_e3/CLKOUT2_Inferred
+                        sys_clk|u_pll/u_pll_e3/CLKOUT2_Inferred
+                                                    38.228       0.000              0             31
+====================================================================================================
+
+Hold Summary(Fast Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ sys_clk                sys_clk                      0.264       0.000              0            273
+ ddrphy_clkin           ddrphy_clkin                 0.061       0.000              0          16295
+ ioclk0                 ioclk0                       0.383       0.000              0             24
+ ioclk1                 ioclk1                       0.383       0.000              0             72
+ cmos1_pclk             cmos1_pclk                   0.100       0.000              0             64
+ cmos1_pclk_16bit       cmos1_pclk_16bit             0.102       0.000              0            321
+ pix_clk                pix_clk                      0.250       0.000              0          16715
+ cfg_clk                cfg_clk                      0.252       0.000              0            861
+ hdmi_ddr_ov5640_top|rgmii_rxc
+                        hdmi_ddr_ov5640_top|rgmii_rxc
+                                                     0.334       0.000              0             54
+ pll_phase|eth_pll_phase/u_pll_e3/CLKOUT0
+                        pll_phase|eth_pll_phase/u_pll_e3/CLKOUT0
+                                                     0.111       0.000              0          10760
+ sys_clk|u_pll/u_pll_e3/CLKOUT2_Inferred
+                        sys_clk|u_pll/u_pll_e3/CLKOUT2_Inferred
+                                                     0.334       0.000              0             31
+====================================================================================================
+
+Recovery Summary(Fast Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ sys_clk                sys_clk                     17.917       0.000              0             64
+ ddrphy_clkin           ddrphy_clkin                 6.263       0.000              0           2398
+ cmos1_pclk_16bit       cmos1_pclk_16bit            21.855       0.000              0              8
+ pix_clk                pix_clk                     11.767       0.000              0             62
+ cfg_clk                cfg_clk                     96.385       0.000              0             32
+====================================================================================================
+
+Removal Summary(Fast Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ sys_clk                sys_clk                      0.443       0.000              0             64
+ ddrphy_clkin           ddrphy_clkin                 0.267       0.000              0           2398
+ cmos1_pclk_16bit       cmos1_pclk_16bit             0.266       0.000              0              8
+ pix_clk                pix_clk                      0.703       0.000              0             62
+ cfg_clk                cfg_clk                      1.198       0.000              0             32
+====================================================================================================
+
+Minimum Pulse Width Summary(Fast Corner):
+****************************************************************************************************
+                                                                         WPWS Failing     WPWS Total
+ Clock                                            WPWS(ns)    TPWS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+

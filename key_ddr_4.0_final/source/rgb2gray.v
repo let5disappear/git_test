@@ -1,6 +1,6 @@
 `timescale 1ns / 1ps
 
-//ÐÞ¸Ä
+//
 module rgb2gray (
     input  wire        clk,
     input  wire        rst_n,

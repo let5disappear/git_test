@@ -1,0 +1,2 @@
+Verilog-4163: [D:/pango/PDS_project/key_ddr_4.0_final/source/check_sum.vh(line number: 2)] Global declarations are illegal in verilog, Enable SystemVerilog features first.
+Verilog-4163: [D:/pango/PDS_project/key_ddr_4.0_final/source/check_sum.vh(line number: 13)] Global declarations are illegal in verilog, Enable SystemVerilog features first.
